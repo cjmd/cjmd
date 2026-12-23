@@ -21,8 +21,6 @@ These started as problems in my own life. Most are live and used by real people.
 | **We Have Coffee at Home** | A home café ordering app. Guests order from a menu, the barista gets a push notification, and a bar mode swaps coffee for cocktails. Built on Supabase with Firebase Cloud Messaging. | [athome.coffee](https://athome.coffee) |
 | **Ditto Duties** | A quest tracker for the cozy game Pokémon Pokopia, with theming for multiple games. 232 sign-ups, 160 in the first week. | [dittoduties.com](https://dittoduties.com) |
 | **Can You Caddie?** | A free daily golf puzzle. You get a golfer's swing numbers and pick the club and aim line to land one shot on the green. | [canyoucaddie.golf](https://canyoucaddie.golf) |
-| **Trace to the Top** | A golf game where you read a launch monitor tracer and guess the shot's stats. | In progress |
-| **Last Track Standing** | Pick the best song from each of an artist's albums, then run a head-to-head bracket until one song is left. | In progress |
 
 Smaller things I've made for myself:
 
